@@ -12,7 +12,7 @@ I'm looking for software, ML and data roles. I can intern from January 2027 and 
 
 **[EpiDetect](https://github.com/Sameer6556/EpiDetect)** picks up seizures in EEG recordings. It got 99.40% accuracy in 10-fold cross-validation on the Bonn dataset, which is 3 mistakes in 500 signals. The paper that came out of it was accepted at IEEE SILCON 2026.
 
-**[Coupon ROI](https://github.com/Sameer6556/coupon-roi-targeting)** checks if a grocery store's coupons really worked, using 1.47 million rows of real transactions. Shoppers who got coupons spent $29 a week more than those who didn't. Compared with similar shoppers, the gap was only about $0.97, so roughly break-even.
+**[97 Cents](https://github.com/Sameer6556/97Cents)** checks if a grocery store's coupons really worked, using 1.47 million rows of real transactions. Shoppers who got coupons spent $29 a week more than those who didn't. Compared with similar shoppers, the gap was only about $0.97, so roughly break-even.
 
 **[Kovo](https://github.com/Sameer6556/Kovo)** is a course platform with sign-in, payments and video lessons, built with React, Node, Express and MongoDB.
 
